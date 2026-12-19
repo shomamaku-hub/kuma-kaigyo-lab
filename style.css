@@ -156,3 +156,27 @@ footer.site a:hover{color:#fff;text-decoration:underline}
   .footer-brand{grid-column:1/-1}
   th,td{padding:9px 11px}
 }
+/* ---------- best-practice layer (NerdWallet/GOV.UK/WCAG/CWV) ---------- */
+:root{--sub:#46564f;--faint:#5f7169}
+body{font-size:17.5px;line-height:1.95;text-rendering:optimizeLegibility}
+.article{max-width:760px}
+.article p,.article li{max-width:42em}
+.skip{position:absolute;left:-9999px;top:0;background:var(--green);color:#fff;padding:12px 20px;z-index:100;border-radius:0 0 12px 0}
+.skip:focus{left:0;color:#fff}
+:focus-visible{outline:3px solid #f7c948;outline-offset:2px;border-radius:4px}
+.gnav a,.header-cta a{min-height:44px;display:inline-flex;align-items:center}
+.cta{min-height:52px}
+.faq summary{min-height:44px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;background:#f7faf7;border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:18px 0 6px;font-size:.85rem;color:var(--sub)}
+.trust b{color:var(--green)}
+.toc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 22px;margin:1.6em 0}
+.toc b{color:var(--green);font-size:.9rem;letter-spacing:.08em}
+.toc ol{margin:.5em 0 0;padding-left:1.4em}
+.toc li{margin:.3em 0;font-size:.94rem}
+h2{scroll-margin-top:130px}
+.cards a{content-visibility:auto;contain-intrinsic-size:0 150px}
+img{max-width:100%;height:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:760px){body{font-size:17px}.article p,.article li{max-width:none}}
+@media print{header.site,footer.site,.cta-wrap,.related,.gnav{display:none}body{background:#fff}.article{box-shadow:none;border:none}}
+
