@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuma-kaigyo-lab.vercel.app/sitemap.xml
