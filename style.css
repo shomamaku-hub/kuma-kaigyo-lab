@@ -40,7 +40,7 @@ nav.gnav{border-top:1px solid var(--line);background:#fff}
 .hero{background:radial-gradient(900px 420px at 85% -10%,rgba(185,138,47,.28),transparent 60%),radial-gradient(700px 380px at -10% 110%,rgba(20,122,90,.55),transparent 60%),linear-gradient(135deg,#0b2f26,var(--green) 55%,#123f31);color:#fff}
 .hero-in{max-width:1080px;margin:0 auto;padding:56px 20px 48px}
 .hero-kicker{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--gold-l);border:1px solid rgba(243,233,210,.4);border-radius:999px;padding:5px 14px;margin-bottom:20px}
-.hero h1{font-family:var(--serif);font-size:clamp(1.7rem,4.4vw,2.6rem);line-height:1.45;margin:0 0 16px;letter-spacing:.02em;max-width:22em}
+.hero h1{font-family:var(--serif);font-size:clamp(1.7rem,4.4vw,2.6rem);line-height:1.45;margin:0 0 16px;letter-spacing:.02em;max-width:22em;color:#fff}
 .hero p.lead{color:#d7e6dc;max-width:44em;margin:0 0 26px;font-size:1.02rem}
 .hero-stats{display:flex;flex-wrap:wrap;gap:12px}
 .hero-stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:12px 20px;min-width:132px}
@@ -180,6 +180,9 @@ img{max-width:100%;height:auto}
 @media(max-width:760px){body{font-size:17px}.article p,.article li{max-width:none}}
 /* contrast safeguards: dark-area text inherits light color */
 .hero strong,.hero b,.topbar strong,footer.site strong,footer.site b,th strong,th b,.cta strong,.cta b,.cat-badge strong,.header-cta strong{color:inherit}
+/* dark-area headings: global h1-h3 colors must not leak onto dark backgrounds */
+.hero h1,.hero h2,.hero h3,.topbar h1,.topbar h2,.topbar h3,footer.site h1,footer.site h2,footer.site h3,footer.site h4,th h1,th h2,th h3,.cta h1,.cta h2,.cta h3,.cat-badge h1,.cat-badge h2,.cat-badge h3,.header-cta h1,.header-cta h2,.header-cta h3{color:#fff;border:none;padding-left:0}
+.hero h2::after,.topbar h2::after,footer.site h2::after,th h2::after,.cta h2::after{display:none}
 .footer-brand .logo-name em{color:var(--gold-l)}
 @media print{header.site,footer.site,.cta-wrap,.related,.gnav{display:none}body{background:#fff}.article{box-shadow:none;border:none}}
 
